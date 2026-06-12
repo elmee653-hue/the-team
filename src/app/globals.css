@@ -1,0 +1,41 @@
+@import '@fontsource/plus-jakarta-sans/400.css';
+@import '@fontsource/plus-jakarta-sans/500.css';
+@import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --purple-core: #5B21B6;
+  --purple-vivid: #7C3AED;
+  --purple-light: #A78BFA;
+  --purple-subtle: #EDE9FE;
+  --amber: #F59E0B;
+  --black: #0D0D0D;
+  --surface: #111111;
+  --surface2: #1A1A1A;
+  --border: #2A2A2A;
+  --text-primary: #F0EEF8;
+  --text-secondary: #888888;
+  --text-muted: #444444;
+  --off-white: #F8F7F5;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--black);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .display {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
